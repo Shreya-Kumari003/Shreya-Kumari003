@@ -1,50 +1,38 @@
-[![MasterHead](https://github.com/Shreya-Kumari003/Shreya-Kumari003/blob/main/banner.png)](https://github.com/Shreya-Kumari003)
+[![Shreya Kumari - Full Stack Developer](https://github.com/Shreya-Kumari003/Shreya-Kumari003/blob/main/banner.png)](https://github.com/Shreya-Kumari003)
 
-<h1 align="center">Hello! I'm Shreya Kumari</h1>
-<h3 align="center">A dedicated and creative fullstack developer from India</h3>
+# Hi, I'm Shreya Kumari
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shreya-kumari003&label=Profile%20views&color=0e75b6&style=flat" alt="shreya-kumari003" /> </p>
+### Full Stack Developer and AI Engineer | Python, FastAPI, Next.js, LLMs
 
-<img align="right" alt="Coding" width="400" height="400" src="https://github.com/Shreya-Kumari003/Shreya-Kumari003/blob/main/banner.gif">
+Software engineer with 2+ years of experience building REST APIs, full stack web apps, RAG and LLM pipelines, and voice AI. Based in Gurugram, India.
 
-- 🔭 I’m currently working on **My portfolio website 😁**
+[LinkedIn](https://www.linkedin.com/in/shreya-kumari-b650b921a/) | [Portfolio](https://my-portfolio-pi-six-64.vercel.app/) | [Email](mailto:shreyarajput600@gmail.com)
 
-- 🌱 And also learning **Angular and framer motion**
+## What I work on
 
-- ⚡ Know what I'm also good at? [Publishing research papers](https://ieeexplore.ieee.org/abstract/document/10668899)
+- **LLM evaluation:** built an LLM agent evaluation harness from scratch in Python 3.12, with isolated Docker grading, pluggable model adapters and 1,000+ automated tests (Ethara AI)
+- **Enterprise apps:** Odoo modules for employee onboarding, assessments and an internal wiki, plus Flutter web features (Ethara AI)
+- **RAG and LLM pipelines:** document Q&A and intelligent search with OpenAI APIs, LangChain, Pinecone and Chroma (Oodles Technologies)
+- **Voice AI:** real-time speech-to-text and text-to-speech with Whisper, Coqui TTS and FastAPI (Oodles Technologies)
 
-- 👨‍💻 All of my projects are available at [My Portfolio](https://my-portfolio-pi-six-64.vercel.app/)
+## Tech stack
 
-- 💬 Ask me about **react, node, veu, bootstrap and more!**
+| Area | Tools |
+| --- | --- |
+| Languages | Python, JavaScript, TypeScript, Dart, SQL, HTML5, CSS3 |
+| Backend | FastAPI, Django, Django REST Framework, Flask, Odoo, REST APIs |
+| Frontend | Next.js, Tailwind CSS, Material UI, React Query, Flutter Web |
+| AI and LLM | RAG, LangChain, OpenAI APIs, LLM evaluation, prompt engineering, Whisper, Coqui TTS |
+| Databases | PostgreSQL, MySQL, Redis, Pinecone, Chroma |
+| DevOps and tools | Docker, Git, GitHub, pytest, uv, Postman, Sentry, Linear, Figma |
 
-- 📫 How to reach me **shreyarajput600@gmail.com**
+## Projects on GitHub
 
-- 📄 Know about my experiences [My Resume](https://drive.google.com/file/d/1Zj53EiWZffCDEh5BxXShb8EDEkX36q_S/view)
+- [HRMS Lite Dashboard](https://github.com/Shreya-Kumari003/HRMSLiteDashboard): full stack HR dashboard with React and Django REST Framework ([live demo](https://hrms-lite-dashboard.vercel.app))
+- [Expense Tracker](https://github.com/Shreya-Kumari003/Expenses-Tracker): Django app for tracking spending and budgets, with Chart.js reports
+- [Portfolio](https://github.com/Shreya-Kumari003/My-Portfolio): personal site in TypeScript ([live site](https://my-portfolio-pi-six-64.vercel.app/))
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/shreya-kumari-b650b921a/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/shreya-kumari-b650b921a/" height="30" width="40" /></a>
-</p>
+## Research and education
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-    <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>
-     <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> 
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-    <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> 
-    <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a>
-    <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> 
-    <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>  
-    <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> 
-    <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> 
-    <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> 
-    <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-    <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a>  
-     </p>
-
-<div align="center" style="display: flex; justify-content: center; align-items: center; flex-direction: column-reverse">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=shreya-kumari003&show_icons=true&locale=en&layout=compact" alt="shreya-kumari003" style="width: 50%;">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=shreya-kumari003" alt="shreya-kumari003" style="width: 50%;">
-</div>
-
-
+- [Research paper on IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/10668899)
+- Master of Computer Applications (MCA), Amity University, Jharkhand, 2022 to 2024
